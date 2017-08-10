@@ -19,4 +19,4 @@ AdminPage instance is needed to create page using the Settings API
 
 ## Additional Notes
 
-Peasy Admin creates form names and database records by converting dashes (-) into underscores (_). Therefore, it is highly recommended to use dashes for the slug attribute. 
+Peasy Admin creates form names and database records by converting dashes (`-`) into underscores (`_`). Therefore, it is highly recommended to use dashes for the slug attribute. 
