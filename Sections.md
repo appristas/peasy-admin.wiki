@@ -15,8 +15,8 @@ This function creates `PeasyAdmin\Section` instance and you will immediately see
 - `PeasyAdmin\Section::description( string $description )`: Set description for the section
 - `PeasyAdmin\Section::callback( callback $callback )`: Change default rendering function for section. Example:
 
-        $section->callback( function( $description ) {
-            echo '<p>' . esc_html( $description ) . '</p>';
-        } );
+    $section->callback( function( $description ) {
+        echo '<p>' . esc_html( $description ) . '</p>';
+    } );
 
 - `PeasyAdmin\Section::fields() : PeasyAdmin\FieldSet`: Accesses FieldSet member variable that is responsible for creating all the fields.
