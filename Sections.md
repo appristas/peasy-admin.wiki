@@ -10,6 +10,17 @@ Once you have created `PeasyAdmin\AdminPage` instance, a section can be created 
 
 This function creates `PeasyAdmin\Section` instance and you will immediately see a section being added to the page.
 
+## Example
+
+    add_action( 'peasy_init', function() {
+        $admin_page = new PeasyAdmin\AdminPage( 'Test admin', 'test-admin' );
+        $section = $admin_page->section( 'Section #1' );
+        $section->description( 'My description' );
+        $section->callback( function( $description ) {
+             echo '<p style="color: red;">' . esc_html( $description ) . '</p>';
+        } );
+    } );
+
 ## Reference
 
 - `PeasyAdmin\Section::description( string $description )`: Set description for the section
